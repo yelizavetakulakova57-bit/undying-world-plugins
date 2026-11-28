@@ -1,0 +1,19 @@
+name: UndyingInspection
+version: '1.0'
+authors: [Yelizaveta Kulakova]
+main: ru.undying.inspection.UndyingInspection
+api-version: '1.21'
+softdepend: [Vault]
+commands:
+  inspection:
+    description: Основная команда плагина обходов
+    aliases: [insp]
+permissions:
+  undyinginspection.player:
+    default: true
+  undyinginspection.mod:
+    default: op
+  undyinginspection.host:
+    default: op
+  undyinginspection.admin:
+    default: op

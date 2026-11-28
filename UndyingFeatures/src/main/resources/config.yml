@@ -1,0 +1,152 @@
+modules:
+  spit:
+    cooldown-seconds: 3
+  scale:
+    min-value: 0.5
+    max-value: 2
+  torch:
+    light-level: 15
+  radius:
+    distance: 20
+    disabled-worlds:
+      - "world_the_end"
+    max-speed-squared-per-tick: 4.0
+  chunkload:
+    max-time-seconds: 18000
+    min-tps: 17.0
+    npc:
+      name: "<gradient:#ffaa00:#ff5500>Чанклоадер %player%</gradient>"
+      skin: "%player%"
+      scale: 0.85
+  itemedit:
+    name-suffix: " <#8c8c8c>✦"
+  scoreboard:
+    # Показывать ли скорборд игрокам, которые еще не переключали его вручную через /scoreboard
+    enabled-by-default: true
+    # Как часто (в тиках, 20 тиков = 1 секунда) обновлять значения баланса на скорборде
+    update-interval-ticks: 20
+    title: "<gradient:#e3c88e:#f2e4c4><b>✦ Баланс ✦</b></gradient>"
+    lines:
+      - ""
+      - "<#f5c542>✪ <#d4d4d4>Монеты: <white>%vault_eco_balance_formatted%"
+      - "<#5ef79b>✦ <#d4d4d4>Гемы: <white>%geckonomy_balance_gems%"
+      - ""
+  architect:
+    item:
+      material: "DEBUG_STICK"
+      name: "<gradient:#00ff88:#00aaff>Жезл Архитектора</gradient>"
+      lore:
+        - "<gray>Универсальный строительный мультитул."
+        - "<yellow>Shift + ПКМ <gray>в воздух — открыть меню"
+        - "<yellow>ПКМ <gray>по блоку — использовать режим"
+    max-line-length: 16
+    max-pillar-height: 10
+    cooldown-ms: 200
+    replacer-blacklisted-materials:
+      - "OBSIDIAN"
+      - "CRYING_OBSIDIAN"
+      - "NETHERITE_BLOCK"
+      - "ANCIENT_DEBRIS"
+      - "BEACON"
+      - "RESPAWN_ANCHOR"
+      - "SPAWNER"
+      - "BEDROCK"
+    blacklisted-materials:
+      - "BEDROCK"
+      - "END_PORTAL"
+      - "END_PORTAL_FRAME"
+      - "NETHER_PORTAL"
+      - "COMMAND_BLOCK"
+      - "BARRIER"
+      - "SPAWNER"
+      - "CHEST"
+      - "TRAPPED_CHEST"
+      - "BARREL"
+      - "SHULKER_BOX"
+      - "WHITE_SHULKER_BOX"
+      - "ORANGE_SHULKER_BOX"
+      - "MAGENTA_SHULKER_BOX"
+      - "LIGHT_BLUE_SHULKER_BOX"
+      - "YELLOW_SHULKER_BOX"
+      - "LIME_SHULKER_BOX"
+      - "PINK_SHULKER_BOX"
+      - "GRAY_SHULKER_BOX"
+      - "LIGHT_GRAY_SHULKER_BOX"
+      - "CYAN_SHULKER_BOX"
+      - "PURPLE_SHULKER_BOX"
+      - "BLUE_SHULKER_BOX"
+      - "BROWN_SHULKER_BOX"
+      - "GREEN_SHULKER_BOX"
+      - "RED_SHULKER_BOX"
+      - "BLACK_SHULKER_BOX"
+      - "FURNACE"
+      - "BLAST_FURNACE"
+      - "SMOKER"
+      - "DROPPER"
+      - "DISPENSER"
+      - "HOPPER"
+      - "OBSERVER"
+      - "DAYLIGHT_DETECTOR"
+      - "REDSTONE_WIRE"
+      - "REPEATER"
+      - "COMPARATOR"
+      - "OAK_DOOR"
+      - "SPRUCE_DOOR"
+      - "BIRCH_DOOR"
+      - "JUNGLE_DOOR"
+      - "ACACIA_DOOR"
+      - "DARK_OAK_DOOR"
+      - "MANGROVE_DOOR"
+      - "CHERRY_DOOR"
+      - "BAMBOO_DOOR"
+      - "CRIMSON_DOOR"
+      - "WARPED_DOOR"
+      - "IRON_DOOR"
+      - "COPPER_DOOR"
+      - "EXPOSED_COPPER_DOOR"
+      - "WEATHERED_COPPER_DOOR"
+      - "OXIDIZED_COPPER_DOOR"
+      - "WAXED_COPPER_DOOR"
+      - "WAXED_EXPOSED_COPPER_DOOR"
+      - "WAXED_WEATHERED_COPPER_DOOR"
+      - "WAXED_OXIDIZED_COPPER_DOOR"
+      - "OAK_SIGN"
+      - "SPRUCE_SIGN"
+      - "BIRCH_SIGN"
+      - "JUNGLE_SIGN"
+      - "ACACIA_SIGN"
+      - "DARK_OAK_SIGN"
+      - "MANGROVE_SIGN"
+      - "CHERRY_SIGN"
+      - "BAMBOO_SIGN"
+      - "CRIMSON_SIGN"
+      - "WARPED_SIGN"
+      - "OAK_WALL_SIGN"
+      - "SPRUCE_WALL_SIGN"
+      - "BIRCH_WALL_SIGN"
+      - "JUNGLE_WALL_SIGN"
+      - "ACACIA_WALL_SIGN"
+      - "DARK_OAK_WALL_SIGN"
+      - "MANGROVE_WALL_SIGN"
+      - "CHERRY_WALL_SIGN"
+      - "BAMBOO_WALL_SIGN"
+      - "CRIMSON_WALL_SIGN"
+      - "WARPED_WALL_SIGN"
+      - "ITEM_FRAME"
+      - "GLOW_ITEM_FRAME"
+      - "WHITE_BED"
+      - "ORANGE_BED"
+      - "MAGENTA_BED"
+      - "LIGHT_BLUE_BED"
+      - "YELLOW_BED"
+      - "LIME_BED"
+      - "PINK_BED"
+      - "GRAY_BED"
+      - "LIGHT_GRAY_BED"
+      - "CYAN_BED"
+      - "PURPLE_BED"
+      - "BLUE_BED"
+      - "BROWN_BED"
+      - "GREEN_BED"
+      - "RED_BED"
+      - "BLACK_BED"

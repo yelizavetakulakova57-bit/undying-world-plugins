@@ -1,0 +1,80 @@
+prefix: "<gradient:#ffaa00:#ff5500><bold>Обходы</bold></gradient> <dark_gray>»</dark_gray> "
+
+topic:
+  current: "<gray>Тема ближайшего обхода:</gray> <gold>{topic}</gold>"
+  not_set: "<red>Тема для следующего обхода еще не установлена!</red>"
+  updated: "<green>Тема обхода успешно изменена на:</green> <gold>{topic}</gold>"
+
+lock:
+  enabled: "<red>Прием и изменение заявок на обход успешно заморожены!</red>"
+  disabled: "<green>Прием заявок на обход разморожен.</green>"
+
+apply:
+  success: "<green>Ваша заявка успешно подана!</green> <gray>Описание:</gray> {description}"
+  reapply: "<yellow>Координаты вашей заявки и описание успешно обновлены!</yellow>"
+  canceled: "<red>Ваша заявка была отменена.</red>"
+  no_request: "<red>У вас нет поданной заявки на обход!</red> <gray>Подать заявку:</gray> <gold>/inspection apply <x> <y> <z> <описание></gold>"
+  already_exists: "<red>У вас уже есть активная заявка! Используйте /inspection status или /inspection reapply для смены точки.</red>"
+  banned: "<red>Вы заблокированы и не можете подавать заявки!</red>\n<gray>Причина:</gray> {reason}\n<gray>Истекает:</gray> {expires}"
+  frozen: "<red>Подача и изменение заявок временно заморожены модерацией перед началом обхода!</red>"
+  invalid_coords: "<red>Ошибка! Укажите корректные числовые координаты: /inspection apply <x> <y> <z> <описание></red>"
+
+mod:
+  approved: "<green>Заявка игрока {player} успешно одобрена!</green>"
+  rejected: "<red>Заявка игрока {player} отклонена.</red>"
+  notify_player_rejected: "<red>Ваша заявка на обход была отклонена модератором.</red>\n<gray>Причина:</gray> {reason}"
+  enter_reason: "<yellow>Введите причину отказа в чат (или 'cancel' для отмены):</yellow>"
+  status_changed: "<green>Статус заявки игрока <white>{player}</white> успешно изменен на <gold>{status}</gold>.</green>"
+  request_not_found: "<red>Активная заявка от игрока {player} не найдена.</red>"
+  invalid_status: "<red>Неизвестный статус. Доступны: PENDING, APPROVED, REJECTED, VISITED</red>"
+
+inspection:
+  notify_build_evaluating: "<gradient:#ffaa00:#ff5500><bold>Ваша постройка прямо сейчас оценивается!</bold></gradient>"
+  not_started: "<red>Нельзя назначить победителей до начала обхода! Сначала запустите обход командой <gold>/inspection start</gold>.</red>"
+  start_broadcast:
+    - ""
+    - "<gradient:#ffaa00:#ff5500><bold>✦ ОБХОД ПОСТРОЕК НАЧАЛСЯ! ✦</bold></gradient>"
+    - "<gray>Тема обхода:</gray> <gold>{topic}</gold>"
+    - "<gray>Ведущий уже отправляется к первым участникам!</gray>"
+    - ""
+  finished_broadcast:
+    - ""
+    - "<gradient:#ffaa00:#ff5500><bold>✦ ИТОГИ ОБХОДА ПОСТРОЕК ✦</bold></gradient>"
+    - "<gray>Тема:</gray> <gold>{topic}</gold>"
+    - ""
+    - "<gold>🥇 1 Место:</gold> <white>{winner_1}</white>"
+    - "<yellow>🥈 2 Место:</yellow> <white>{winner_2}</white>"
+    - "<white>🥉 3 Место:</white> <white>{winner_3}</white>"
+    - ""
+
+rewards:
+  claimed: "<green>Вы успешно забрали все доступные награды за обход!</green>"
+  partial_claimed: "<yellow>Часть наград получена! Освободите место в инвентаре для получения оставшихся предметов, затем введите</yellow> <gold>/inspection rewards</gold> <yellow>повторно.</yellow>"
+  inventory_full: "<red>Ваш инвентарь полностью заполнен! Освободите место, чтобы забрать награды.</red>"
+  no_rewards: "<gray>У вас нет не забранных наград.</gray>"
+  notify_on_join: "<gold><bold>Вам доступны не забранные награды за обход!</bold></gold> <gray>Используйте</gray> <yellow>/inspection rewards</yellow>"
+
+help:
+  player:
+    - "<gradient:#ffaa00:#ff5500><bold>✦ СПРАВКА ПО ОБХОДАМ ПОСТРОЕК ✦</bold></gradient>"
+    - " <gold>/inspection topic</gold> <gray>— Посмотреть тему текущего обхода</gray>"
+    - " <gold>/inspection apply <x> <y> <z> <описание></gold> <gray>— Подать заявку на указанные координаты</gray>"
+    - " <gold>/inspection reapply <x> <y> <z> [описание]</gold> <gray>— Изменить координаты вашей заявки</gray>"
+    - " <gold>/inspection status</gold> <gray>— Открыть GUI-меню управления вашей заявкой</gray>"
+    - " <gold>/inspection cancel</gold> <gray>— Отменить свою заявку</gray>"
+    - " <gold>/inspection rewards</gold> <gray>— Забрать награды за прошлые обходы</gray>"
+    - "<dark_gray>--------------------------------------------------</dark_gray>"
+  admin:
+    - "<gradient:#ffaa00:#ff5500><bold>✦ АДМИН-СПРАВКА: UNDYING INSPECTION ✦</bold></gradient>"
+    - " <gold>/inspection lock</gold> <gray>— Заморозить/разморозить прием заявок</gray>"
+    - " <gold>/inspection settopic <тема></gold> <gray>— Установить тему обхода</gray>"
+    - " <gold>/inspection mod</gold> <gray>— Открыть GUI модерации заявок</gray>"
+    - " <gold>/inspection start</gold> <gray>— Открыть GUI проведения обхода</gray>"
+    - " <gold>/inspection setstatus <ник> <статус></gold> <gray>— Изменить статус заявки</gray>"
+    - " <gold>/inspection ban <ник> <время> <причина></gold> <gray>— Бан на заявки</gray>"
+    - " <gold>/inspection unban <ник></gold> <gray>— Снять бан на заявки</gray>"
+    - " <gold>/inspection reload</gold> <gray>— Перезагрузить конфигурацию</gray>"
+    - "<dark_gray>--------------------------------------------------</dark_gray>"
+
+errors:
+  unknown_command: "<red>Неизвестная команда. Введите </red><gold>/inspection help</gold><red> для получения справки.</red>"

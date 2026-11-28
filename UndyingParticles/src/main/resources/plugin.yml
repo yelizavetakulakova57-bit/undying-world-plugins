@@ -1,0 +1,10 @@
+name: UndyingParticles
+version: 1.0.0
+main: ru.undyingparticles.UndyingParticles
+api-version: "1.21"
+authors: [Yelizaveta Kulakova]
+description: Высокооптимизированный плагин на кастомные частицы.
+commands:
+  particles:
+    description: Открыть GUI частиц или выполнить команды управления
+    aliases: [ particle ]

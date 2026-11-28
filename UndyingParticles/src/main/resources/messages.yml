@@ -1,0 +1,8 @@
+prefix: "<gray>[<gradient:gold:yellow>Частицы</gradient>]</gray> "
+no-permission: "<red>У вас нет прав на это действие."
+reloaded: "<green>Конфигурации плагина успешно перезагружены!"
+particle-selected: "<green>Вы успешно выбрали частицу: <name>"
+shape-selected: "<green>Вы сменили форму частиц на: <name>"
+particles-cleared: "<yellow>Ваши частицы отключены."
+locked-lore: "<red>Доступно с ранга: <rank>"
+plugin-off: "<yellow>Отображение частиц выключено."

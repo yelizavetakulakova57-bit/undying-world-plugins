@@ -1,0 +1,291 @@
+# =======================================================
+# ⚙️ ОБЩИЕ ЭЛЕМЕНТЫ И КНОПКИ УПРАВЛЕНИЯ
+# =======================================================
+common_buttons:
+  previous_page:
+    material: "ARROW"
+    name: "<gold>◄ Предыдущая страница</gold>"
+    lore:
+      - "<gray>Перейти на страницу {page}</gray>"
+  next_page:
+    material: "ARROW"
+    name: "<gold>Следующая страница ►</gold>"
+    lore:
+      - "<gray>Перейти на страницу {page}</gray>"
+  no_previous_page:
+    material: "ARROW"
+    name: "<dark_gray>◄ Предыдущая страница</dark_gray>"
+    lore:
+      - "<gray>Это первая страница</gray>"
+  no_next_page:
+    material: "ARROW"
+    name: "<dark_gray>Следующая страница ►</dark_gray>"
+    lore:
+      - "<gray>Это последняя страница</gray>"
+  close:
+    material: "BARRIER"
+    name: "<red><bold>Закрыть</bold></red>"
+
+# =======================================================
+# 1. МЕНЮ МОДЕРАЦИИ (/inspection mod)
+# =======================================================
+moderation_gui:
+  title: "<gradient:#ffaa00:#ff5500><bold>Модерация Заявок</bold></gradient>"
+  size: 54
+
+  mask:
+    - "B B B B B B B B B"
+    - "B F F F F F F F B"
+    - "B F F F F F F F B"
+    - "B F F F F F F F B"
+    - "B F F F F F F F B"
+    - "B B N B C B P B B"
+
+  fillers:
+    B:
+      material: "GRAY_STAINED_GLASS_PANE"
+      name: " "
+    F:
+      material: "BLACK_STAINED_GLASS_PANE"
+      name: " "
+
+  card_item:
+    material: "PLAYER_HEAD"
+    name: "<gold>Заявка: <white>{player}</white></gold>"
+    lore:
+      - "<gray>Описание:</gray> <white>{description}</white>"
+      - "<gray>Координаты:</gray> <white>{x}, {y}, {z}</white>"
+      - ""
+      - "<yellow>ЛКМ</yellow> <gray>— Телепортироваться</gray>"
+      - "<green>ПКМ</green> <gray>— Одобрить заявку</gray>"
+      - "<red>Shift+ПКМ / Q</red> <gray>— Отклонить (причина в чат)</gray>"
+
+# =======================================================
+# 2. МЕНЮ ПРОВЕДЕНИЯ ОБХОДА (/inspection host)
+# =======================================================
+inspection_gui:
+  title: "<gradient:#ffaa00:#ff5500><bold>Управление Обходом</bold></gradient>"
+  size: 54
+
+  mask:
+    - "B B B B A B B B B"
+    - "B F F F F F F F B"
+    - "B F F F F F F F B"
+    - "B F F F F F F F B"
+    - "B F F F F F F F B"
+    - "N B S B C B W B P"
+
+  fillers:
+    B:
+      material: "GRAY_STAINED_GLASS_PANE"
+      name: " "
+    F:
+      material: "BLACK_STAINED_GLASS_PANE"
+      name: " "
+
+  status_cards:
+    approved:
+      material: "PLAYER_HEAD"
+      name: "<gold>{player}</gold>"
+      lore:
+        - "<gray>Описание:</gray> <white>{description}</white>"
+        - "<gray>Координаты:</gray> <white>X: {x}, Y: {y}, Z: {z}</white>"
+        - ""
+        - "<yellow>Статус:</yellow> <green>Одобрено (Ожидает посещения)</green>"
+        - "<gray>Клик — Телепортироваться</gray>"
+    visited:
+      material: "PLAYER_HEAD"
+      name: "<gray>[Просмотрено] {player}</gray>"
+      lore:
+        - "<gray>Описание:</gray> <white>{description}</white>"
+        - "<gray>Координаты:</gray> <white>X: {x}, Y: {y}, Z: {z}</white>"
+        - ""
+        - "<yellow>Статус:</yellow> <gray>Посещено</gray>"
+        - "<gray>Клик — Телепортироваться повторно</gray>"
+
+  special_buttons:
+    start_inspection:
+      material: "NETHER_STAR"
+      name: "<gradient:#55ff55:#00aa00><bold>Начать Обход</bold></gradient>"
+      lore:
+        - "<gray>Нажмите, чтобы включить BossBar</gray>"
+        - "<gray>и отправить анонс в чат о начале!</gray>"
+    next_target:
+      material: "COMPASS"
+      name: "<gold><bold>Следующая Постройка</bold></gold>"
+      lore:
+        - "<gray>Нажмите, чтобы телепортироваться</gray>"
+        - "<gray>к первой непросмотренной постройке.</gray>"
+    finish_winners:
+      material: "GOLDEN_APPLE"
+      name: "<yellow><bold>Выбрать Победителей</bold></yellow>"
+      lore:
+        - "<gray>Перейти в меню распределения</gray>"
+        - "<gray>призовых мест и завершения обхода.</gray>"
+
+# =======================================================
+# 3. ВЫБОР ПОБЕДИТЕЛЕЙ (WINNERS SELECTOR)
+# =======================================================
+winners_gui:
+  title: "<gradient:#ffaa00:#ff5500><bold>Выбор Победителей</bold></gradient>"
+  size: 54
+
+  mask:
+    - "B B B 1 2 3 B B B"
+    - "B B B B B B B B B"
+    - "B B B B B B B B B"
+    - "F F F F F F F F F"
+    - "F F F F F F F F F"
+    - "N B B V A B B B P"
+
+  fillers:
+    B:
+      material: "GRAY_STAINED_GLASS_PANE"
+      name: " "
+    F:
+      material: "BLACK_STAINED_GLASS_PANE"
+      name: " "
+
+  pedestal_slots:
+    1: 3
+    2: 4
+    3: 5
+
+  empty_pedestal_item:
+    material: "ARMOR_STAND"
+    name: "<yellow>Пьедестал: {place} Место</yellow>"
+    lore:
+      - "<gray>Выберите игрока снизу,</gray>"
+      - "<gray>а затем нажмите сюда для назначения.</gray>"
+
+  buttons:
+    back_to_host:
+      material: "ARROW"
+      name: "<red><bold>Назад к Обходу</bold></red>"
+      lore:
+        - "<gray>Вернуться в меню управления обходом</gray>"
+
+  confirm_button:
+    material: "EMERALD_BLOCK"
+    name: "<green><bold>Завершить и Выдать Награды</bold></green>"
+    lore:
+      - "<gray>Подтвердить выбор победителей,</gray>"
+      - "<gray>выдать призы и завершить обход.</gray>"
+
+# =======================================================
+# 4. МЕНЮ НАГРАД (/inspection rewards)
+# =======================================================
+rewards_gui:
+  title: "<gradient:#ffaa00:#ff5500><bold>Ваши Награды</bold></gradient>"
+  size: 54
+
+  mask:
+    - "B B B B B B B B B"
+    - "F F F F F F F F F"
+    - "F F F F F F F F F"
+    - "F F F F F F F F F"
+    - "F F F F F F F F F"
+    - "N B B A C B B B P"
+
+  fillers:
+    B:
+      material: "GRAY_STAINED_GLASS_PANE"
+      name: " "
+    F:
+      material: "BLACK_STAINED_GLASS_PANE"
+      name: " "
+
+  claim_all_button:
+    material: "NETHER_STAR"
+    name: "<gradient:#55ff55:#00aa00><bold>Забрать Все Награды</bold></gradient>"
+    lore:
+      - "<gray>Нажмите, чтобы забрать все зачисленные</gray>"
+      - "<gray>предметы и выполнить призовые команды.</gray>"
+
+  # ВАЖНО: Внешний вид новых наград (иконки, описание, имя) теперь настраивается
+  # напрямую в config.yml в блоке rewards.
+  # Этот предмет используется только как резервный (Legacy) для старых записей в базе данных.
+  command_reward_item:
+    material: "PAPER"
+    name: "<gold><bold>Особая Награда</bold></gold>"
+    lore:
+      - "<gray>Команда:</gray> <white>{command}</white>"
+      - ""
+      - "<yellow>Клик — Активировать эту награду отдельно</yellow>"
+
+# =======================================================
+# 5. ЛИЧНОЕ МЕНЮ СТАТУСА ИГРОКА (/inspection status)
+# =======================================================
+status_gui:
+  title: "<gradient:#ffaa00:#ff5500><bold>Ваша Заявка на Обход</bold></gradient>"
+  size: 45
+
+  mask:
+    - "B B B B B B B B B"
+    - "B F F F I F F F B"
+    - "B F C F F F R F B"
+    - "B F F F F F F F B"
+    - "B B B B X B B B B"
+
+  fillers:
+    B:
+      material: "GRAY_STAINED_GLASS_PANE"
+      name: " "
+    F:
+      material: "BLACK_STAINED_GLASS_PANE"
+      name: " "
+
+  no_application_item:
+    material: "BARRIER"
+    name: "<red><bold>Заявка не найдена</bold></red>"
+    lore:
+      - "<gray>Вы еще не подавали заявку на этот обход.</gray>"
+      - ""
+      - "<gray>Подайте заявку командой:</gray>"
+      - "<gold>/inspection apply <x> <y> <z> <описание></gold>"
+
+  info_card:
+    material: "PLAYER_HEAD"
+    name: "<gold><bold>Информация о вашей постройке</bold></gold>"
+    lore:
+      - "<gray>Тема обхода:</gray> <yellow>{topic}</yellow>"
+      - "<gray>Координаты:</gray> <white>X: {x}, Y: {y}, Z: {z}</white>"
+      - "<gray>Описание:</gray> <white>{description}</white>"
+      - ""
+      - "<gray>Статус заявки:</gray> {status_formatted}"
+      - "{reject_reason_line}"
+
+  buttons:
+    reapply_location:
+      material: "COMPASS"
+      name: "<yellow><bold>Переставить координаты</bold></yellow>"
+      lore:
+        - "<gray>Нажмите, чтобы привязать заявку</gray>"
+        - "<gray>к вашей текущей позиции в игре.</gray>"
+    cancel_application:
+      material: "REDSTONE_BLOCK"
+      name: "<red><bold>Удалить заявку</bold></red>"
+      lore:
+        - "<gray>Нажмите, чтобы отозвать заявку</gray>"
+        - "<gray>и выйти из участия в обходе.</gray>"
+
+# =======================================================
+# 6. ЗАГЛУШКИ ДЛЯ ПУСТЫХ СПИСКОВ (EMPTY STATES)
+# =======================================================
+empty_state_items:
+  moderation_empty:
+    material: "GREEN_STAINED_GLASS_PANE"
+    name: "<green><bold>Заявок нет</bold></green>"
+    lore:
+      - "<gray>В данный момент нет нерассмотренных</gray>"
+      - "<gray>заявок на модерацию.</gray>"
+  inspection_empty:
+    material: "ORANGE_STAINED_GLASS_PANE"
+    name: "<gold><bold>Список пуст</bold></gold>"
+    lore:
+      - "<gray>Одобренные постройки отсутствуют.</gray>"
+  rewards_empty:
+    material: "CHEST"
+    name: "<gray>Награды отсутствуют</gray>"
+    lore:
+      - "<gray>У вас нет доступных наград за прошлые обходы.</gray>"

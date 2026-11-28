@@ -1,0 +1,123 @@
+unick_menu:
+  title: "<prefix>Выбор градиента"
+  size: 27
+  filler:
+    enabled: true
+    material: GRAY_STAINED_GLASS_PANE
+    name: " "
+  items:
+    fire:
+      slot: 11
+      material: BLAZE_POWDER
+      name: "<gradient:#ff0000:#ff8800>Огненный ник</gradient>"
+      lore:
+        - "<gray>Дает вашему нику огненный эффект."
+        - "<yellow>Кликните для выбора."
+      permission: "undyingfeatures.nick.fire"
+      format: "<gradient:#ff0000:#ff8800>%player%</gradient>"
+    aqua:
+      slot: 15
+      material: HEART_OF_THE_SEA
+      name: "<gradient:#00ffff:#0088ff>Водный ник</gradient>"
+      lore:
+        - "<gray>Дает вашему нику водный эффект."
+        - "<yellow>Кликните для выбора."
+      permission: "undyingfeatures.nick.aqua"
+      format: "<gradient:#00ffff:#0088ff>%player%</gradient>"
+    reset:
+      slot: 22
+      material: BARRIER
+      name: "<red>Сбросить ник"
+      lore:
+        - "<gray>Возвращает стандартный ник."
+      format: "reset"
+    close:
+      slot: 26
+      material: IRON_DOOR
+      name: "<red>Закрыть меню"
+      lore:
+        - "<gray>Нажмите, чтобы закрыть окно."
+      format: "close"
+
+architect_menu:
+  title: "<gradient:#e6b981:#e8d1a7>❖ Настройки Архитектора ❖</gradient>"
+  size: 27
+  filler:
+    enabled: true
+    material: BLACK_STAINED_GLASS_PANE
+    name: " "
+  items:
+    debug:
+      slot: 10
+      material: COMMAND_BLOCK
+      name: "<gradient:#55ff55:#aaffaa>▪ Vanilla Debug</gradient>"
+      lore:
+        - ""
+        - "<gray>Меняет свойства блоков (например,"
+        - "<gray>поворот ступенек, тип плиты)."
+        - ""
+        - "<white>Как использовать в игре:"
+        - "<gray>ЛКМ по блоку <dark_gray>— <white>Выбрать свойство"
+        - "<gray>ПКМ по блоку <dark_gray>— <white>Изменить значение"
+        - ""
+        - "<yellow>► Кликните, чтобы выбрать этот режим"
+      mode: "DEBUG"
+    line:
+      slot: 12
+      material: STICK
+      name: "<gradient:#ffff55:#ffaa00>▪ Линия (Line)</gradient>"
+      lore:
+        - ""
+        - "<gray>Строит плоскую прямую линию"
+        - "<gray>строго по горизонтали (слоями)."
+        - ""
+        - "<white>Текущая длина: <gold>%size% <white>бл."
+        - ""
+        - "<yellow>ЛКМ <dark_gray>— <white>Выбрать режим"
+        - "<yellow>ПКМ <dark_gray>— <white>Увеличить длину (на +1)"
+        - "<yellow>Shift + ПКМ <dark_gray>— <white>Увеличить длину (на +5)"
+      mode: "LINE"
+    pillar:
+      slot: 13
+      material: QUARTZ_PILLAR
+      name: "<gradient:#ff55ff:#ffaaee>▪ Столб (Pillar)</gradient>"
+      lore:
+        - ""
+        - "<gray>Возводит вертикальный столб вверх"
+        - "<gray>или вниз от кликнутого блока."
+        - ""
+        - "<white>Текущая высота: <light_purple>%size% <white>бл."
+        - ""
+        - "<yellow>ЛКМ <dark_gray>— <white>Выбрать режим"
+        - "<yellow>ПКМ <dark_gray>— <white>Увеличить высоту (на +1)"
+        - "<yellow>Shift + ПКМ <dark_gray>— <white>Увеличить высоту (на +5)"
+      mode: "PILLAR"
+    surface:
+      slot: 14
+      material: SMOOTH_STONE_SLAB
+      name: "<gradient:#55ffff:#aaffff>▪ Плоскость (Surface)</gradient>"
+      lore:
+        - ""
+        - "<gray>Строит плоскую платформу 3x3,"
+        - "<gray>прилегающую к стороне клика."
+        - ""
+        - "<yellow>► Кликните, чтобы выбрать этот режим"
+      mode: "SURFACE"
+    replacer:
+      slot: 16
+      material: GOLDEN_HOE
+      name: "<gradient:#ffaa00:#ff5555>▪ Замена (Replacer)</gradient>"
+      lore:
+        - ""
+        - "<gray>Умная замена блоков. Заменяет"
+        - "<gray>массив соседних одинаковых блоков"
+        - "<gray>на блок из вашей левой руки."
+        - ""
+        - "<yellow>► Кликните, чтобы выбрать этот режим"
+      mode: "REPLACER"
+    close:
+      slot: 26
+      material: BARRIER
+      name: "<red>✘ Закрыть меню"
+      lore: []
+      mode: "CLOSE"

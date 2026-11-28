@@ -1,0 +1,98 @@
+prefix: "<#8c8c8c>[</#8c8c8c><gradient:#e3c88e:#f2e4c4>Фичи</gradient><#8c8c8c>]</#8c8c8c> "
+
+general:
+  no_permission: "<prefix><#e38e8e>У вас нет доступа к этой команде."
+  reload_success: "<prefix><#8ee3a3>Конфигурация успешно обновлена."
+
+spit:
+  success: "<prefix><#d4d4d4>Вы плюнули."
+  cooldown: "<prefix><#e38e8e>Подождите <white><time> сек. <#e38e8e>перед следующим использованием."
+
+scale:
+  usage: "<prefix><#d4d4d4>Использование: <white>/uscale <значение> <#d4d4d4>или <white>reset\n<prefix><#d4d4d4>Админ: <white>/uscale change <игрок> <размер> <#d4d4d4>| <white>/uscale reset <игрок>"
+  success: "<prefix><#d4d4d4>Ваш размер изменен на <white><scale><#d4d4d4>."
+  reset: "<prefix><#d4d4d4>Установлен <white>стандартный <#d4d4d4>размер."
+  invalid_number: "<prefix><#e38e8e>Пожалуйста, укажите корректное число."
+  out_of_bounds: "<prefix><#e38e8e>Допустимый размер: от <white><min> <#e38e8e>до <white><max><#e38e8e>."
+  revoked: "<prefix><#e38e8e>Доступ истек. <#d4d4d4>Размер сброшен до стандарта."
+  player_not_found: "<prefix><#e38e8e>Игрок не найден или находится офлайн."
+  changed_other: "<prefix><#d4d4d4>Размер игрока <white><player> <#d4d4d4>принудительно изменен на <white><scale><#d4d4d4>."
+  changed_by_admin: "<prefix><#e3c88e>Ваш размер был изменен администратором на <white><scale><#e3c88e>."
+  reset_other: "<prefix><#d4d4d4>Размер игрока <white><player> <#d4d4d4>успешно сброшен."
+  reset_by_admin: "<prefix><#e3c88e>Ваш размер был сброшен администратором до стандартного."
+
+torch:
+  enabled: "<prefix><#d4d4d4>Динамический свет: <#8ee3a3>включен<#d4d4d4>."
+  disabled: "<prefix><#d4d4d4>Динамический свет: <#e38e8e>выключен<#d4d4d4>."
+
+radius:
+  enabled: "<prefix><#d4d4d4>Увеличенная прорисовка: <#8ee3a3>включена<#d4d4d4>."
+  disabled: "<prefix><#d4d4d4>Увеличенная прорисовка: <#e38e8e>выключена<#d4d4d4>."
+  world_disabled: "<prefix><#e38e8e>В данном мире прорисовка недоступна. <#d4d4d4>Настройки сброшены."
+  speed_limit: "<prefix><#e38e8e>Скорость превышена. <#d4d4d4>Прорисовка сброшена для стабильности."
+
+nick:
+  success: "<prefix><#d4d4d4>Никнейм успешно <#8ee3a3>обновлен<#d4d4d4>."
+  reset: "<prefix><#d4d4d4>Формат никнейма сброшен до <white>стандартного<#d4d4d4>."
+  no_permission_nick: "<prefix><#e38e8e>У вас нет доступа к выбранному градиенту."
+  revoked: "<prefix><#e38e8e>Доступ к формату истек. <#d4d4d4>Никнейм сброшен."
+
+chunkload:
+  spawned: "<prefix><#8ee3a3>Лоадер установлен <#e3c88e>(3x3) <#8c8c8c>| <#d4d4d4>Остаток: <white><time> <#8c8c8c>| <#d4d4d4>Отключить: <white>/uchunkload"
+  spawn_failed: "<prefix><#e38e8e>Не удалось установить лоадер (чанк не готов). Попробуйте еще раз."
+  despawned: "<prefix><#d4d4d4>Лоадер <#e38e8e>деактивирован<#d4d4d4>. Сохраненное время: <white><time>"
+  no_time: "<prefix><#e38e8e>Дневной лимит исчерпан. <#d4d4d4>Подробнее: <white>/uchunkload info"
+  time_expired: "<prefix><#e38e8e>Время работы истекло. <#d4d4d4>Лоадер деактивирован."
+  citizens_not_found: "<prefix><#e38e8e>Системная ошибка: Ядро Citizens недоступно."
+  pending_task: "<prefix><#d4d4d4>Запрос обрабатывается, пожалуйста, подождите..."
+  warning_5m: "<prefix><#d4d4d4>Чанклоадер завершит работу через <#e3c88e>5 минут<#d4d4d4>."
+  warning_1m: "<prefix><#d4d4d4>Чанклоадер завершит работу через <#e38e8e>1 минуту<#d4d4d4>!"
+  wg_deny: "<prefix><#e38e8e>Установка механизма в чужом регионе запрещена."
+
+  info_active: "<prefix><#d4d4d4>Лоадер: <#8ee3a3>Активен <#8c8c8c>| <#d4d4d4>Координаты: <white><world> (<coords>) <#8c8c8c>| <#d4d4d4>Остаток: <white><time>"
+  info_available: "<prefix><#d4d4d4>Лоадер: <#e3c88e>Свободен <#8c8c8c>| <#d4d4d4>Остаток: <white><time> <#8c8c8c>| <#d4d4d4>Установить: <white>/uchunkload"
+  info_cooldown: "<prefix><#d4d4d4>Лоадер: <#e38e8e>Лимит <#8c8c8c>| <#d4d4d4>Восстановление через: <white><cooldown>"
+
+architect:
+  given: "<prefix><#d4d4d4>Вы получили <gradient:#e3c88e:#f2e4c4>Жезл Архитектора</gradient><#d4d4d4>."
+  blacklisted_material: "<prefix><#e38e8e>Взаимодействие с данным блоком заблокировано."
+  blacklisted_replacer: "<prefix><#e38e8e>Вы не можете заменять этот ценный или технический блок."
+  insufficient_blocks: "<prefix><#e38e8e>В вашем инвентаре недостаточно материалов."
+  wg_deny: "<prefix><#e38e8e>Строительство в данной зоне запрещено."
+  cooldown: "<prefix><#e38e8e>Механизм перегрелся, подождите."
+  unknown_mode: "<prefix><#e38e8e>Указанный режим работы не найден."
+  mode_changed: "<prefix><#d4d4d4>Инструмент перенастроен: <white>%mode%"
+  offhand_empty: "<prefix><#e38e8e>Разместите строительный материал в левой руке."
+  offhand_invalid: "<prefix><#e38e8e>Предмет в левой руке не является блоком или не может быть размещен."
+  player_inside: "<prefix><#e38e8e>Постройка заблокирована для предотвращения застревания."
+  wand_not_in_hand: "<prefix><#e38e8e>Инструмент должен находиться в главной руке."
+  size_not_supported: "<prefix><#e3c88e>⚠ Данный режим не поддерживает настройку размера."
+
+  actionbar_mode: "<gradient:#e3c88e:#f2e4c4><b>❖ Архитектор</b></gradient> <#8c8c8c>|</#8c8c8c> <#d4d4d4>Режим:</#d4d4d4> <#e3c88e><b>%mode%</b></#e3c88e> <#8c8c8c>|</#8c8c8c> <#d4d4d4>Размер:</#d4d4d4> <#e3c88e><b>%size%</b></#e3c88e>"
+  actionbar_mode_no_size: "<gradient:#e3c88e:#f2e4c4><b>❖ Архитектор</b></gradient> <#8c8c8c>|</#8c8c8c> <#d4d4d4>Режим:</#d4d4d4> <#e3c88e><b>%mode%</b></#e3c88e>"
+  actionbar_debug_prop: "<gradient:#e3c88e:#f2e4c4><b>❖ Архитектор</b></gradient> <#8c8c8c>|</#8c8c8c> <#d4d4d4>Свойство:</#d4d4d4> <white>%property%</white> <#8c8c8c>»</#8c8c8c> <#e3c88e><b>%value%</b></#e3c88e>"
+  actionbar_debug_val: "<gradient:#e3c88e:#f2e4c4><b>❖ Архитектор</b></gradient> <#8c8c8c>|</#8c8c8c> <#d4d4d4>Значение:</#d4d4d4> <white>%property%</white> <#8c8c8c>»</#8c8c8c> <#8ee3a3><b>%value%</b></#8ee3a3>"
+
+scoreboard:
+  usage: "<prefix><#d4d4d4>Использование: <white>/scoreboard <on|off>"
+  enabled: "<prefix><#d4d4d4>Скорборд с балансом: <#8ee3a3>включен<#d4d4d4>."
+  disabled: "<prefix><#d4d4d4>Скорборд с балансом: <#e38e8e>выключен<#d4d4d4>."
+  already_enabled: "<prefix><#e3c88e>Скорборд уже включен."
+  already_disabled: "<prefix><#e3c88e>Скорборд уже выключен."
+
+itemedit:
+  no_item: "<prefix><#e38e8e>Возьмите предмет в главную руку."
+  no_advanced_perms: "<prefix><#e38e8e>У вас нет доступа к HEX-цветам и градиентам."
+
+  name_usage: "<prefix><#d4d4d4>Использование: <white>/itemname <название | clear>"
+  name_set: "<prefix><#d4d4d4>Название предмета успешно <#8ee3a3>изменено<#d4d4d4>."
+  name_cleared: "<prefix><#d4d4d4>Оригинальное название предмета <#8ee3a3>восстановлено<#d4d4d4>."
+
+  lore_usage: "<prefix><#d4d4d4>Использование: <white>/itemlore <add|set|remove|insert|clear> [текст/строка]"
+  lore_added: "<prefix><#d4d4d4>Строка успешно <#8ee3a3>добавлена<#d4d4d4> в описание."
+  lore_set: "<prefix><#d4d4d4>Строка <white><line> <#d4d4d4>успешно <#8ee3a3>изменена<#d4d4d4>."
+  lore_removed: "<prefix><#d4d4d4>Строка <white><line> <#d4d4d4>успешно <#e38e8e>удалена<#d4d4d4>."
+  lore_inserted: "<prefix><#d4d4d4>Строка <#8ee3a3>вставлена<#d4d4d4> на позицию <white><line><#d4d4d4>."
+  lore_cleared: "<prefix><#d4d4d4>Описание предмета полностью <#e38e8e>очищено<#d4d4d4>."
+  lore_invalid_line: "<prefix><#e38e8e>Указана некорректная строка. В описании всего <white><max> <#e38e8e>строк."
+  lore_empty: "<prefix><#e38e8e>У этого предмета нет описания."

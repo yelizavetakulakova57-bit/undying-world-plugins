@@ -1,0 +1,37 @@
+settings:
+  update-interval: 5
+  view-distance: 24
+  default-shape: "TRAIL"
+
+gui:
+  title: "<bold><gradient:dark_gray:black>Выбор частиц</gradient></bold>"
+  size: 45
+
+  # Настройка декоративного стекла
+  filler:
+    material: "GRAY_STAINED_GLASS_PANE"
+    name: " "
+
+  # Настройка отображения заблокированных частиц
+  locked:
+    material: "GRAY_DYE"
+    lore:
+      - ""
+      - "<red>❌ Недоступно</red>"
+      - "<gray>Требуется ранг: <rank>"
+
+  buttons:
+    clear:
+      slot: 39 # Сдвинуто под размер 45
+      material: "BARRIER"
+      name: "<red><bold>Очистить частицы"
+    shape:
+      slot: 40 # Сдвинуто под размер 45
+      material: "ARMOR_STAND"
+      name: "<gold><bold>Сменить форму"
+    close:
+      slot: 41 # Сдвинуто под размер 45
+      material: "RED_STAINED_GLASS_PANE"
+      name: "<dark_red><bold>Закрыть"
+
+# ... остальной конфиг остается без изменений

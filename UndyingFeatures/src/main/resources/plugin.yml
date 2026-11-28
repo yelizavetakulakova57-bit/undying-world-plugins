@@ -1,0 +1,87 @@
+name: UndyingFeatures
+version: '1.0.0'
+main: com.undyingworld.undyingfeatures.UndyingFeatures
+api-version: '1.20'
+description: Кастомные фичи для сервера Undying World
+authors: [Yelizaveta Kulakova]
+
+softdepend:
+  - Citizens
+  - PlaceholderAPI
+
+commands:
+  undyingfeatures:
+    description: Главная админ-команда плагина
+    usage: /<command> reload
+    aliases: [ufe, uf]
+  uscale:
+    description: Изменить размер персонажа
+    usage: /<command> <значение|reset> | change <игрок> <значение>
+  utorch:
+    description: Персональное динамическое освещение
+    usage: /<command>
+  uradius:
+    description: Увеличенная дальность прорисовки
+    usage: /<command>
+  unick:
+    description: Открыть меню выбора формата ника
+    usage: /<command>
+  uchunkload:
+    description: Поставить/убрать бота-чанклоадер
+    usage: /<command>
+  uarchitect:
+    description: Мультитул Архитектора
+    usage: /<command> [mode] [size]
+    aliases: [ubuild, uwand]
+  spit:
+    description: Плюнуть частицами
+    usage: /<command>
+  itemname:
+    description: Переименовать предмет в руке
+    usage: /<command> <название|clear>
+    aliases: [ irename, rename, iname, ]
+  itemlore:
+    description: Управление описанием предмета в руке
+    usage: /<command> <add|set|remove|insert|clear> [значения]
+    aliases: [ irelore, relore, lore, ilore ]
+  scoreboard:
+    description: Включить/выключить скорборд с балансом монет и гемов
+    usage: /<command> <on|off>
+    aliases: [sb]
+
+permissions:
+  undyingfeatures.admin:
+    description: Доступ к админ-командам (/uf reload)
+    default: op
+  undyingfeatures.scale:
+    description: Доступ к изменению размера
+  undyingfeatures.scale.bypass:
+    description: Обход лимитов размера (min/max)
+    default: op
+  undyingfeatures.torch:
+    description: Доступ к динамическому освещению
+  undyingfeatures.radius:
+    description: Доступ к увеличенной дальности прорисовки
+  undyingfeatures.unick:
+    description: Доступ к смене формата ника
+  undyingfeatures.chunkload:
+    description: Доступ к установке чанклоадеров
+  undyingfeatures.architect:
+    description: Доступ к Жезлу Архитектора
+    default: op
+  undyingfeatures.spit:
+    description: Доступ к плевку частицами
+  undyingfeatures.itemname:
+    description: Доступ к переименованию (ванильные цвета и базовый MiniMessage)
+  undyingfeatures.itemname.advanced:
+    description: Доступ к HEX, градиентам и радуге при переименовании
+  undyingfeatures.itemlore:
+    description: Доступ к изменению лора (ванильные цвета и базовый MiniMessage)
+  undyingfeatures.itemlore.advanced:
+    description: Доступ к HEX, градиентам и радуге в лоре
+  undyingfeatures.scale.others:
+    description: Доступ к изменению размера других игроков (игнорируя лимиты)
+    default: op
+  undyingfeatures.scoreboard:
+    description: Доступ к скорборду с балансом монет и гемов
+    default: true

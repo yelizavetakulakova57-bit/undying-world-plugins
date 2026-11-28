@@ -1,0 +1,40 @@
+settings:
+  winners_count: 3
+  current_topic: "Не установлена"
+  is_locked: false # Состояние заморозки заявок
+
+bossbar:
+  enabled: true
+  color: "YELLOW"
+  style: "SEGMENTED_10"
+  title: "<gradient:#ffaa00:#ff5500><bold>✦ ОБХОД ПОСТРОЕК ✦</bold></gradient> <dark_gray>»</dark_gray> <gray>Прогресс: <yellow>{visited}</yellow>/<gold>{total}</gold></gray>"
+
+rewards:
+  1:
+    commands:
+      - command: "eco give {player} 10000"
+        material: "SUNFLOWER"
+        name: "<gold>10 000 Монет</gold>"
+        lore:
+          - "<gray>Награда за 1 место</gray>"
+          - "<yellow>Клик — Забрать</yellow>"
+      - command: "emoji give {player} smile"
+        material: "PLAYER_HEAD"
+        name: "<yellow>Эмодзи: Улыбка</yellow>"
+    items:
+      - material: "DIAMOND_BLOCK"
+        amount: 5
+  2:
+    commands:
+      - "eco give {player} 5000"
+    items:
+      - material: "GOLD_BLOCK"
+        amount: 3
+        name: "<yellow>Кубок Архитектора II Степени</yellow>"
+  3:
+    commands:
+      - "eco give {player} 2500"
+    items:
+      - material: "IRON_BLOCK"
+        amount: 1
+        name: "<white>Кубок Архитектора III Степени</white>"
